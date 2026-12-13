@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #180c07;
+    color: #fff8e7;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Pro Tournament Carved Mahogany & Gold Striker Glide Track */
+input[type='range'].carrom-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].carrom-slider:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+input[type='range'].carrom-slider::-webkit-slider-runnable-track {
+  height: 12px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #1b0e08 0%, #3a1e11 100%);
+  border: 1px solid rgba(245, 201, 91, 0.52);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.75);
+}
+
+input[type='range'].carrom-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 30px;
+  height: 30px;
+  margin-top: -10px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fae6a8 46%, #d99b26 100%);
+  border: 2.5px solid #2a140a;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.68), inset 0 1px 2px rgba(255, 255, 255, 0.92);
+  transition: transform 110ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type='range'].carrom-slider:not(:disabled):hover::-webkit-slider-thumb,
+input[type='range'].carrom-slider:not(:disabled):active::-webkit-slider-thumb {
+  transform: scale(1.12);
+}
+
+input[type='range'].carrom-slider::-moz-range-track {
+  height: 12px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #1b0e08 0%, #3a1e11 100%);
+  border: 1px solid rgba(245, 201, 91, 0.52);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.75);
+}
+
+input[type='range'].carrom-slider::-moz-range-thumb {
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fae6a8 46%, #d99b26 100%);
+  border: 2.5px solid #2a140a;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.68);
+}

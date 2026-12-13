@@ -1,0 +1,6 @@
+{
+  "name": "Carrom Royal",
+  "description": "High-FPS 2D Carrom Pool tabletop game with realistic sub-stepped physics, smooth touch and mouse controls, Web Audio sound synthesis, AI opponents, and 2-player pass-and-play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
